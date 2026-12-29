@@ -1,5 +1,11 @@
 # AGENTS.md
 
+## Set up and run
+
+Follow [local setup](CONTRIBUTING.md#run-it-locally) with Node 24. In a fresh checkout use `npm ci`, `npm run db:migrate:local`, and optionally `npm run db:seed:local` on an empty demo database. Run `npm run dev` and inspect `/history?m=mk_crp` with fictional records. Stop with Ctrl-C. Leave billed AI off.
+
+## Development
+
 Overview and quick deploy: `README.md`. Deploy details, sign-in and updating: `docs/deploying.md`. Architecture: `docs/how-it-works.md`. Commands: `CONTRIBUTING.md`. Settings, sign-in and import fixes: `docs/operating.md`. Rules that are not obvious from the code:
 
 - This repository is public and deployed by other people into their own Cloudflare accounts. Nothing account-specific goes in it: no account or resource IDs, domains, Access values or email addresses, in code, config, docs, tests or commit messages. `npm run check:neutral` enforces it. The one exception is the link to the public demo at the top of `README.md`. Settings a deployment needs are Worker variables or secrets (`Settings` in `src/worker/lib.ts`), never `wrangler.jsonc` `vars`.

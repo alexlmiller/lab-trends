@@ -16,6 +16,13 @@ Keep all your lab results in one place and see how they change over time. You ru
 
 Screenshots use fictional sample data. Lab Trends records what your lab reported; it isn't a medical device and doesn't give medical advice.
 
+## Try it with an agent
+
+```text
+Read AGENTS.md in https://github.com/alexlmiller/lab-trends first.
+Show me the CRP history chart with the fictional sample records. Keep everything local and leave Workers AI off.
+```
+
 ## Deploy your own
 
 You need a [Cloudflare account](https://dash.cloudflare.com/sign-up) with [R2](https://developers.cloudflare.com/r2/get-started/) turned on (**Storage & databases > R2**). R2 asks for a payment method and charges nothing inside its free allowance.
