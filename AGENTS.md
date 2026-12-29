@@ -1,8 +1,10 @@
-# AGENTS.md
+# Lab Trends
 
 ## Set up and run
 
-Follow [local setup](CONTRIBUTING.md#run-it-locally) with Node 24. In a fresh checkout use `npm ci`, `npm run db:migrate:local`, and optionally `npm run db:seed:local` on an empty demo database. Run `npm run dev` and inspect `/history?m=mk_crp` with fictional records. Stop with Ctrl-C. Leave billed AI off.
+With Node 24 in a fresh checkout, run `npm ci`. Set `DEMO_MODE=read-only` in a new ignored `.dev.vars`. Use an empty local database. Run `npm run db:migrate:local`, `npm run db:seed:local` and `npm run dev`. On the printed localhost URL, select Morgan and open `/history?m=mk_crp`. Verify the 38.2 mg/L spike. Stop with Ctrl+C.
+
+No Cloudflare account or real records needed. Leave billed Workers AI off. For writable tests use [local development setup](CONTRIBUTING.md#run-it-locally).
 
 ## Access and privacy
 
