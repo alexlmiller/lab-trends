@@ -15,6 +15,8 @@ No Cloudflare account or real records needed. Leave billed Workers AI off. For w
 
 ## Records
 
+Read the [product requirements](docs/PRD.md) and [design](docs/DESIGN.md) before product changes.
+
 - Extractors propose `extraction_candidates.document`. Only [commit](src/worker/commit.ts) writes accepted panels and results in one D1 batch. Derive views client-side from the subject dataset, without cached tables.
 - Preserve `raw_value`, `raw_units` and `reference_text`. Use [deriveResultFields](src/shared/semantics.ts). Reported flags win. Never infer from catalog ranges or convert units. Compare notation only for mixed-unit warnings. Use `dayNumber()` for calendar dates.
 - Show range status only for outliers. Treat correlations as leads. Pair every r with n, 95% interval and change-on-change correlation.
